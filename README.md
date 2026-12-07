@@ -1,42 +1,4 @@
 Read me I use to drag and drop images to get public URLs to images. 
 
-<img width="1440" height="900" alt="verifyOddOneOutSelected" src="https://github.com/user-attachments/assets/7204e57b-ba75-44cc-a87e-4472fc15db6c" />
-<img width="1440" height="900" alt="verifyOddOneOut" src="https://github.com/user-attachments/assets/feeecc89-249b-4920-95e9-4d72fb452c25" />
-<img width="1440" height="725" alt="verifyEmpties" src="https://github.com/user-attachments/assets/db85c46c-0206-4252-98b8-ebc999787fcf" />
-<img width="1440" height="900" alt="verify" src="https://github.com/user-attachments/assets/a6779c79-26c3-438f-a6aa-3e8eacd148cc" />
-<img width="1440" height="953" alt="timeline" src="https://github.com/user-attachments/assets/1ba4ecd4-b1ad-4b5e-9eea-f0e4d4e4e3fb" />
-<img width="1440" height="931" alt="sites" src="https://github.com/user-attachments/assets/8fb45254-3883-49c9-a82f-8f8a905e0796" />
-<img width="1440" height="1067" alt="projects" src="https://github.com/user-attachments/assets/af461130-0350-4e2d-bf1f-70f29ab7fe57" />
-<img width="1440" height="900" alt="processQueue" src="https://github.com/user-attachments/assets/f63b7bbf-e1c9-420f-beff-98e71e036938" />
-<img width="1440" height="1205" alt="perClass" src="https://github.com/user-attachments/assets/7739da3f-11ee-441a-9596-5c94d3bbf59b" />
-<img width="1065" height="1200" alt="page--v6-simple-mode" src="https://github.com/user-attachments/assets/0fb52b65-a7f3-48fc-af5d-763b783c0154" />
-<img width="1200" height="760" alt="page--v6-macos-installer" src="https://github.com/user-attachments/assets/7ad08f1e-2b5c-45f9-b897-c4f9d15acb34" />
-<img width="1200" height="864" alt="page--v6-advanced-mode" src="https://github.com/user-attachments/assets/bc328477-2e42-4e44-9bbe-5b88236fafff" />
-<img width="1000" height="750" alt="page--two-confidences" src="https://github.com/user-attachments/assets/cd7048e9-ece3-42a0-ba51-a84b758381d9" />
-<img width="1200" height="313" alt="page--timelapse-recognitions-menu" src="https://github.com/user-attachments/assets/da5443ee-c1b1-45cb-a6ef-78c9770c54c8" />
-<img width="1150" height="362" alt="page--timelapse-import-menu" src="https://github.com/user-attachments/assets/dbb405a4-edc5-4c43-901c-8606053be280" />
-<img width="1400" height="937" alt="page--save-recognition-file" src="https://github.com/user-attachments/assets/522831a3-f310-4ec8-9c4c-fb74f3179cc3" />
-<img width="887" height="1200" alt="page--restore-backup" src="https://github.com/user-attachments/assets/6c3534ba-f5ae-46ad-8d91-1c478cd1d32b" />
-<img width="1200" height="847" alt="page--reconnect-folders" src="https://github.com/user-attachments/assets/5c26313b-07be-45ce-8876-3a87112aff19" />
-<img width="900" height="399" alt="page--no-capture-dates" src="https://github.com/user-attachments/assets/a5ae25b8-a7f7-4a17-84be-c48a34784fff" />
-<img width="1000" height="793" alt="page--label-filter-tree" src="https://github.com/user-attachments/assets/383f569f-04c3-49e0-b4ba-7461d9bbaac8" />
-<img width="1200" height="803" alt="page--home-analyse-a-folder" src="https://github.com/user-attachments/assets/958b91e0-a32b-4db9-a3d3-4a34a9e8b811" />
-<img width="676" height="660" alt="page--help-diagnostic-report" src="https://github.com/user-attachments/assets/b9f6bd7c-5812-46cf-b66e-e8cffee22d6a" />
-<img width="1100" height="812" alt="page--adjust-dates" src="https://github.com/user-attachments/assets/6ca2c312-1468-4d12-ad3d-6df46b8f0c7a" />
-<img width="900" height="342" alt="page--add-label-search" src="https://github.com/user-attachments/assets/70b16404-a4a1-4e0e-8214-0afb7161a086" />
-<img width="721" height="900" alt="page--add-label-gbif" src="https://github.com/user-attachments/assets/7f80d1a4-70f3-4c01-8b7c-ec6a4f0bbe84" />
-<img width="1440" height="900" alt="mapSatellite" src="https://github.com/user-attachments/assets/5f9f5f8a-d420-46b3-b2ba-5443b6263a37" />
-<img width="1440" height="900" alt="map" src="https://github.com/user-attachments/assets/ea96f53d-5738-41fe-a09c-7b9c8fc79258" />
-<img width="1178" height="980" alt="folderRunSaved" src="https://github.com/user-attachments/assets/93a86aac-0b93-403c-b49c-b4d2b3f61775" />
-<img width="1440" height="900" alt="folderRun4Save" src="https://github.com/user-attachments/assets/c6bf8517-b20b-4064-b73d-4c084a9edb22" />
-<img width="1271" height="952" alt="folderRun3Counts" src="https://github.com/user-attachments/assets/71948042-9e25-4aea-92af-43afb0686372" />
-<img width="1440" height="900" alt="folderRun2Labels" src="https://github.com/user-attachments/assets/d4fc573e-a860-4a7c-ac36-84be440fbb87" />
-<img width="1440" height="900" alt="folderRun1Setup" src="https://github.com/user-attachments/assets/beb4d82a-70bc-4add-aec5-19ad251da788" />
-<img width="1440" height="900" alt="export" src="https://github.com/user-attachments/assets/86bd9558-5334-47dd-9fb7-551467da8698" />
-<img width="1440" height="1555" alt="deployments" src="https://github.com/user-attachments/assets/1dba68ba-7266-4d9d-9489-45ffeb61d709" />
-<img width="1440" height="1290" alt="dashboard" src="https://github.com/user-attachments/assets/bf57c226-c22c-4c8a-8fa9-04b7be01c07e" />
-<img width="1440" height="900" alt="counts" src="https://github.com/user-attachments/assets/fe6a4a2e-a192-444c-a779-d10be6095074" />
-<img width="1440" height="1069" alt="confusionMatrix" src="https://github.com/user-attachments/assets/c8fc78c3-ee3c-45d7-a248-382ab39e179e" />
-<img width="1440" height="860" alt="calibration" src="https://github.com/user-attachments/assets/030f05da-dd9f-4850-930b-aeb8bb2317d6" />
-<img width="1440" height="900" alt="appHome" src="https://github.com/user-attachments/assets/a05a96a1-a6f0-4282-b335-ab287633f159" />
-<img width="1440" height="931" alt="activity" src="https://github.com/user-attachments/assets/fd37694b-dfba-4788-953e-b017fa553fc1" />
+<img width="1624" height="1060" alt="Screenshot 2026-12-07 at 22 20 02" src="https://github.com/user-attachments/assets/7cd1f544-e655-40d1-afca-c4f415a66ba9" />
+<img width="1624" height="1060" alt="Screenshot 2026-12-07 at 22 18 33" src="https://github.com/user-attachments/assets/d8a22355-3bba-4a89-b79b-24bcd4b773cf" />
